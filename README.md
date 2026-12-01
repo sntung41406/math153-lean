@@ -42,7 +42,7 @@ The curriculum is structured into four progressive phases, moving from basic com
 | 8 | 6 | [Induction](Modules/06-induction/06-Induction.md) |
 | 9 | 7 | [Functions](Modules/07-functions/07-Functions.md) |
 | 10 | 8 | [Sets](Modules/08-sets/08-Sets.md) |
-| 11 | 9 | Relations |
+| 11 | 9 | [Relations](Modules/09-relations/09-Relations.md) |
 | 12 | — | **Consolidation week** — extended practice across Modules 7–9 |
 | 13 | 10 | Groups and Rings |
 | 14 | 11 | Linear Algebra |
@@ -85,6 +85,7 @@ This repository is not a channel for submitting coursework — see [Contributing
 - [Module 6 — Induction](Slides/6-Induction-slides.html)
 - [Module 7 — Functions](Slides/7-Functions-slides.html)
 - [Module 8 — Sets](Slides/8-Sets-slides.html)
+- [Module 9 — Relations](Slides/9-Relations-slides.html)
 
 Slides are published once each deck has had its presenter notes stripped and reviewed for student-safe content.
 

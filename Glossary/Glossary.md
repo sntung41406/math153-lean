@@ -217,6 +217,15 @@ Named lemmas used by the Module 8 examples:
 
 Entries from earlier weeks that gain a new use this week: [`ext`](ext.md) (reducing a set equality to an iff), [`Set.image` and `Set.preimage`](Set.image-preimage.md) (proving how images and preimages interact with unions and intersections), [`rintro`](rintro.md) (taking apart a membership in an image, a union, or an intersection), [`Function.LeftInverse` and `Function.RightInverse`](Function.LeftInverse-RightInverse.md) (proving that a listing of the integers is a bijection), and [`Int.natAbs`](Int.natAbs.md) (inside a piecewise definition, alongside [`omega`](omega.md)).
 
+## Week 11
+
+Named lemmas used by the Module 9 examples:
+
+- [`Nat.dvd_antisymm`](Nat.dvd_antisymm.md)
+- [`Int.ModEq.refl`, `Int.ModEq.symm` and `Int.ModEq.trans`](Int.ModEq.refl-symm-trans.md)
+
+Entries from earlier weeks that gain a new use this week: [`Int.ModEq`](Int.ModEq.md) (as an equivalence relation, and in the sets that form its equivalence classes), [`Int.modEq_iff_dvd`](Int.modEq_iff_dvd.md) (proving transitivity of congruence through divisibility, as on paper), and [`ext`](ext.md) (proving that two equivalence classes are equal, and antisymmetry of `⊆` by mutual inclusion).
+
 ## What gets an entry
 
 Commands, tactics, syntax, Mathlib definitions such as `Even`, and editor features that the course teaches get an entry. A named Mathlib lemma gets an entry when students need it to read, reuse, or understand a released example — including a lemma that only supports the main idea, such as `sq_nonneg` inside an `nlinarith` call or `mul_right_cancel₀` behind a cancellation step. A lemma no released example mentions by name does not get an entry yet.
