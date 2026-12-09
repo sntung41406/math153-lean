@@ -226,6 +226,80 @@ Named lemmas used by the Module 9 examples:
 
 Entries from earlier weeks that gain a new use this week: [`Int.ModEq`](Int.ModEq.md) (as an equivalence relation, and in the sets that form its equivalence classes), [`Int.modEq_iff_dvd`](Int.modEq_iff_dvd.md) (proving transitivity of congruence through divisibility, as on paper), and [`ext`](ext.md) (proving that two equivalence classes are equal, and antisymmetry of `⊆` by mutual inclusion).
 
+## Week 13
+
+Definitions:
+
+- [`Group`, `AddGroup` and `AddCommGroup`](Group-AddGroup-AddCommGroup.md)
+- [`Equiv.Perm`](Equiv.Perm.md)
+- [`Equiv.swap`](Equiv.swap.md)
+- [`ZMod`](ZMod.md)
+
+Named lemmas used by the Module 10 examples:
+
+- [`add_assoc`](add_assoc.md)
+- [`add_zero` and `zero_add`](add_zero-zero_add.md)
+- [`add_neg_cancel` and `neg_add_cancel`](add_neg_cancel-neg_add_cancel.md)
+- [`add_comm`](add_comm.md)
+- [`mul_assoc`](mul_assoc.md)
+- [`mul_inv_cancel`](mul_inv_cancel.md)
+- [`mul_one`](mul_one.md)
+- [`inv_eq_of_mul_eq_one_right`](inv_eq_of_mul_eq_one_right.md)
+- [`Int.cast_add`](Int.cast_add.md)
+
+Entries from earlier weeks that gain a new use this week: [`congrArg`](congrArg.md) (evaluating two equal permutations at the same point), [`calc`](calc.md) (deriving the inverse of a product from the group axioms, one axiom per step), and [`decide`](decide.md) (computing with specific permutations and in `ZMod n`).
+
+## Week 14
+
+Tactics:
+
+- [`refine`](refine.md)
+- [`simpa`](simpa.md)
+
+Syntax:
+
+- [`•` (scalar multiplication)](smul.md)
+
+Definitions:
+
+- [`Module`](Module.md)
+
+Named lemmas used by the Module 11 examples:
+
+- [`smul_add` and `add_smul`](smul_add-add_smul.md)
+- [`add_left_cancel`](add_left_cancel.md)
+- [`Prod.ext_iff`](Prod.ext_iff.md)
+
+Entries from earlier weeks that gain a new use this week: [`AddCommGroup`](Group-AddGroup-AddCommGroup.md) (the vector addition of a vector space, next to `Module`), [`add_zero` and `zero_add`](add_zero-zero_add.md) (for the scalar $0 + 0$ and the vector $z + 0$ in the proof that $0v = 0$), [`have`](have.md) (naming the intermediate equalities of that proof), [`rw`](rw.md) (rewriting with `add_smul` in either direction), [`exact`](exact.md) (supplying the proof that closes each goal), [`∨`](or.md) (now also `Or.inl` and `Or.inr`, the term forms of `left` and `right`), [`∃`](exists.md) (the span as the set of all linear combinations), [`Prod.fst` and `Prod.snd`](Prod.fst-snd.md) (the coordinates that `Prod.ext_iff` compares), [`∃!`](exists-unique.md) (unique coordinates, written out in full), [`intro`](intro.md), [`obtain`](obtain.md) and [`constructor`](constructor.md) (taking apart and splitting statements about coefficients), [`simp`](simp.md) and [`norm_num`](norm_num.md) (with `Prod.ext_iff`, comparing coordinates of pairs), and [`ring`](ring.md) and [`linarith`](linarith.md) (checking and solving the coordinate equations).
+
+## Week 15
+
+Tactics:
+
+- [`fun_prop`](fun_prop.md)
+
+Definitions:
+
+- [`Filter.Tendsto`](Filter.Tendsto.md)
+- [`nhds` and `nhdsWithin`](nhds-nhdsWithin.md), written `𝓝` and `𝓝[≠]`
+- [`Continuous` and `ContinuousAt` (with `Continuous.continuousAt`)](Continuous-ContinuousAt.md)
+- [`HasDerivAt`](HasDerivAt.md)
+- [`DifferentiableAt`](DifferentiableAt.md)
+- [`deriv`](deriv.md)
+- [`slope`](slope.md)
+
+Named lemmas used by the Module 12 examples:
+
+- [`Continuous.tendsto`](Continuous.tendsto.md)
+- [`Filter.Tendsto.mono_left`](Filter.Tendsto.mono_left.md)
+- [`nhdsWithin_le_nhds`](nhdsWithin_le_nhds.md)
+- [`hasDerivAt_pow`](hasDerivAt_pow.md)
+- [`HasDerivAt.differentiableAt` and `HasDerivAt.deriv`](HasDerivAt.differentiableAt-deriv.md)
+- [`hasDerivAt_iff_tendsto_slope`](hasDerivAt_iff_tendsto_slope.md)
+- [`deriv_fun_add`](deriv_fun_add.md)
+
+Entries from earlier weeks that gain a new use this week: [`have`](have.md) (naming the power rule at a point, and stating the differentiability hypotheses of the sum rule), [`norm_num`](norm_num.md) (as `norm_num at h`, computing a limit's value `2 * 3 + 1` or a derivative `↑2 * 3 ^ (2 - 1)` to a number; and computing derivatives with the power rule), [`exact`](exact.md) (closing a goal with the computed fact), [`theorem`](theorem.md) (naming one derivative proof so that three examples can reuse it), [`↔`](iff.md) (using `.mp` to turn a derivative into a limit of difference quotients), [`rw`](rw.md) (rewriting with the sum rule), and [`simp`](simp.md) (computing a derivative with the power rule).
+
 ## What gets an entry
 
 Commands, tactics, syntax, Mathlib definitions such as `Even`, and editor features that the course teaches get an entry. A named Mathlib lemma gets an entry when students need it to read, reuse, or understand a released example — including a lemma that only supports the main idea, such as `sq_nonneg` inside an `nlinarith` call or `mul_right_cancel₀` behind a cancellation step. A lemma no released example mentions by name does not get an entry yet.
