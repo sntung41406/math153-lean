@@ -7,3 +7,5 @@ import Mathlib
 example {x : ℝ} (hx : x = 2) : x = 1 ∨ x = 2 := by
   right
   exact hx
+
+example {x : ℝ} (hx : x = 2) : x = 2 ∨ x = 1 := Or.inl hx
